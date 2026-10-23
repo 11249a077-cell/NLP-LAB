@@ -8,7 +8,7 @@ def tokenize(text):
         r"[a-z']+",
         text.lower()
     )
-words = tokenize(corpus)
+words=tokenize(corpus)
 unigram_counts = Counter(words)
 bigram_counts = Counter()
 for i in range(len(words) - 1):

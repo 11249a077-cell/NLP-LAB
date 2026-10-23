@@ -3,7 +3,9 @@ import random
 from collections import defaultdict, Counter
 corpus = """the quick brown fox jumps over the lazy dog
 the dog barks at the fox
-the quick fox runs away from the dog"""
+the quick fox runs away from the dog
+the fox runs back to forest scared 
+the dog takes a quick nap"""
 def tokenize(sentence):
     sentence = sentence.lower()
     return (
